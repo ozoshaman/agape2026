@@ -40,3 +40,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# fotos exportadas de los jovenes 
+fotos-exportadas/
+exportaciones/
+scripts/

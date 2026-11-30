@@ -15,7 +15,7 @@
              </h2>
            </div>
 
-           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
              <div className="bg-bone-white/5 border border-bone-white/10 rounded-lg p-6 flex flex-col gap-2 text-center">
                <span className="text-racing-red font-semibold uppercase text-sm tracking-widest">
                  Fecha
@@ -50,6 +50,23 @@
                  Cómo llegar
                  <span className="transition-transform group-hover:translate-x-1">→</span>
                </a>
+             </div>
+             <div className="bg-bone-white/5 border border-bone-white/10 rounded-lg p-6 flex flex-col gap-3 text-center items-center">
+               <span className="text-racing-red font-semibold uppercase text-sm tracking-widest">
+                 Horarios
+               </span>
+               <div className="flex flex-col gap-3 text-sm text-bone-white/75">
+                <div className="flex flex-col">
+                  <span className="text-amber-gold font-semibold">Viernes 11</span>
+                  <span>Desayuno 9:00 AM</span>
+                  <span>Inicio 10:00 AM</span>
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-amber-gold font-semibold">Sábado 12</span>
+                  <span>Desayuno 8:00 AM</span>
+                  <span>Inicio 9:00 AM</span>
+                </div>
+              </div>
              </div>
            </div>
          </div>
